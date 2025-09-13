@@ -1,0 +1,15 @@
+{
+  "students": [
+    {
+      "id": "befa",
+      "fullName": "U2FsdGVkX1/lxDokL8QlFPWXCobw5d2mOXOx6+M5rTc=",
+      "email": "U2FsdGVkX189dLZkQSTf0wbJdYUFtAKyvZUmS7MnvRY=",
+      "phoneNumber": "U2FsdGVkX184hs2qTffGT6VloQJCjTks8E5AgWojw5M=",
+      "dateOfBirth": "U2FsdGVkX19r0wrNBiwiS98Q+/Q703p6SWDoeGKAHyA=",
+      "gender": "U2FsdGVkX1/tWslmjOSvDB5EAvPTcQJ5yislHezF9Fg=",
+      "address": "U2FsdGVkX1+cFTU2xANRT+/e3xxSWQppDHPBuYgswm8=",
+      "courseEnrolled": "U2FsdGVkX1+uKlEgVN3nXG+clo3b5KtirMIpdRE0mDo=",
+      "password": "U2FsdGVkX1/J3eZrtoG/G1uXt5EhM2nGoJzgFttq+7I="
+    }
+  ]
+}
